@@ -1,0 +1,22 @@
+# Excluir carpeta de presentación (solo para uso local)
+presentation/
+
+# Archivos compilados
+*.class
+target/
+*.jar
+*.war
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
